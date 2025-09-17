@@ -1,0 +1,16 @@
+[Unit]
+Description=PC1 - Configurador DevSecOps (flujo principal)
+After=network-online.target
+
+[Service]
+Type=simple
+Environment=PORT=8080
+Environment=MESSAGE=Hola
+Environment=RELEASE=v0.1.0
+WorkingDirectory=%h/tu-repo
+ExecStart=/usr/bin/env bash -c 'make run'
+ExecStop=/usr/bin/env bash -c 'make clean'
+Restart=on-failure
+
+[Install]
+WantedBy=default.target
