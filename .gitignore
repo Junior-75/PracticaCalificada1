@@ -1,0 +1,14 @@
+# artefactos y evidencias
+/out/
+/dist/
+/logs/
+/*.log
+
+# entornos locales
+.venv/
+.env
+__pycache__/
+*.pyc
+
+# miscell
+.DS_Store
